@@ -3,7 +3,7 @@
 An Android app that stops YouTube Shorts from being watched. It is meant for parents to set up on a
 child's phone.
 
-[**Download the latest APK**](https://github.com/abulhasanatabdullah/shorts-blocker-releases/releases/latest)
+## 👉 [ডাউনলোড করুন / Download the APK](https://github.com/abulhasanatabdullah/shorts-blocker-releases/releases/latest/download/ShortsBlocker.apk)
 
 Not affiliated with YouTube or Google.
 
@@ -40,6 +40,17 @@ Not affiliated with YouTube or Google.
 - Anyone who can open Android settings can turn the app off or uninstall it.
 - A YouTube update can stop blocking from working.
 - Tested on one Android 14 phone.
+
+## Checking the APK
+
+Every release is signed with the same key. SHA-256 of its certificate:
+
+```
+1A:36:58:8C:FF:3F:79:79:AB:CE:1A:53:29:B7:9B:25:81:02:DD:C0:C3:47:E9:AF:CF:F0:45:B8:C2:F9:ED:04
+```
+
+`apksigner verify --print-certs ShortsBlocker.apk` should report this value. If it does not, do not
+install the file.
 
 ## Privacy
 
