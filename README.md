@@ -55,4 +55,6 @@ install the file.
 ## Privacy
 
 The accessibility service reads the screen only to recognise Shorts. Settings and block counts stay
-on the phone. The app sends nothing anywhere; only Safe YouTube uses the internet, to load YouTube.
+on the phone. At most once a day, when opened, the app asks GitHub for the latest version number, so it can
+tell you about updates. It sends nothing it has seen; GitHub sees what any web request shows,
+such as the IP address. Safe YouTube uses the internet to load YouTube.
