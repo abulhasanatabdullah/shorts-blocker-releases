@@ -12,7 +12,10 @@ Not affiliated with YouTube or Google.
 - Closes a Short or the Shorts tab in the YouTube app by going back.
 - Can refuse `youtube.com/shorts` links, after two settings changes that the app walks you through.
 - Includes "Safe YouTube", a YouTube browser with Shorts removed.
+- Covers the rows of Shorts in the YouTube Home and Subscriptions feeds.
 - Optionally blocks Shorts in browsers. Tested in Chrome only.
+- Trial: optionally closes Reels in Instagram, Facebook and Facebook Lite. Off by default, and not
+  yet tested on a live Reel.
 
 ## Install
 
@@ -36,10 +39,10 @@ Not affiliated with YouTube or Google.
 ## Before you rely on it
 
 - A Short may be visible for a moment before it closes.
-- Only the official YouTube app is watched, not modified YouTube apps.
+- For YouTube, only the official app is watched, not modified ones.
 - Anyone who can open Android settings can turn the app off or uninstall it.
 - A YouTube update can stop blocking from working.
-- Tested on one Android 14 phone.
+- YouTube blocking was tested on one Android 14 phone.
 
 ## Checking the APK
 
@@ -54,7 +57,8 @@ install the file.
 
 ## Privacy
 
-The accessibility service reads the screen only to recognise Shorts. Settings and block counts stay
+The accessibility service reads the screen only to recognise Shorts. It watches the
+YouTube app, and your browsers, Instagram or Facebook only if you turn them on. Settings and block counts stay
 on the phone. At most once a day, when opened, the app asks GitHub for the latest version number, so it can
 tell you about updates. It sends nothing it has seen; GitHub sees what any web request shows,
 such as the IP address. Safe YouTube uses the internet to load YouTube.
