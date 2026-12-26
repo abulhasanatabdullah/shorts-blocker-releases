@@ -14,6 +14,7 @@ Not affiliated with YouTube or Google.
 - Includes "Safe YouTube", a YouTube browser with Shorts removed.
 - Covers the rows of Shorts in the YouTube Home and Subscriptions feeds.
 - Optionally blocks Shorts in browsers. Tested in Chrome only.
+- Tells you by notification when a newer version is out.
 - Trial: optionally closes Reels in Instagram, Facebook and Facebook Lite. Off by default, and not
   yet tested on a live Reel.
 
@@ -59,6 +60,6 @@ install the file.
 
 The accessibility service reads the screen only to recognise Shorts. It watches the
 YouTube app, and your browsers, Instagram or Facebook only if you turn them on. Settings and block counts stay
-on the phone. At most once a day, when opened, the app asks GitHub for the latest version number, so it can
-tell you about updates. It sends nothing it has seen; GitHub sees what any web request shows,
-such as the IP address. Safe YouTube uses the internet to load YouTube.
+on the phone. The app asks GitHub for the latest version number at most once a day on its
+own, and when you tap **Check for updates**. It sends nothing it has seen; GitHub sees what any web
+request shows, such as the IP address. A newer version is announced by a notification. Safe YouTube uses the internet to load YouTube.
